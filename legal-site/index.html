@@ -1,1 +1,146 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0; url=./support/"><title>Tenicue</title></head><body><p><a href="./support/">Open Tenicue Support</a></p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenicue · AI tennis coach and nearby players</title>
+  <meta name="description" content="Upload a practice clip. Tenicue finds your swing, tells you the one thing to fix first, and shows tennis players who are online near you.">
+  <link rel="icon" href="./assets/icon.png">
+  <style>
+    :root { --ink:#10201b; --muted:#56635d; --line:#e3e9e5; --wash:#f4f7f2; --lime:#c6f432; --deep:#0f2420; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:#fff; line-height:1.55; overflow-x:hidden; }
+    a { color:inherit; }
+    .wrap { max-width:1160px; margin:0 auto; padding:0 24px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:22px; text-decoration:none; }
+    .brand img { width:40px; height:40px; border-radius:10px; }
+    nav a { margin-left:28px; text-decoration:none; color:var(--muted); font-weight:500; }
+    nav a:hover { color:var(--ink); }
+    .hero { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; padding:48px 0 72px; }
+    .pill { display:inline-flex; align-items:center; gap:8px; background:#eefbc9; border-radius:999px; padding:7px 16px; font-weight:700; font-size:15px; }
+    h1 { font-size:clamp(40px,6vw,76px); line-height:1.02; letter-spacing:-0.035em; margin:22px 0; }
+    h1 mark { background:linear-gradient(transparent 55%, var(--lime) 55%); color:inherit; padding:0 2px; }
+    .lede { font-size:20px; color:var(--muted); max-width:560px; }
+    .ctas { display:flex; flex-wrap:wrap; gap:14px; margin:30px 0 22px; }
+    .btn { display:inline-flex; align-items:center; gap:10px; border-radius:14px; padding:16px 24px; font-weight:700; font-size:18px; text-decoration:none; }
+    .btn.dark { background:#000; color:#fff; }
+    .btn.line { border:1.5px solid var(--line); }
+    .btn.soon { background:#f1f3f2; color:var(--muted); cursor:default; }
+    .checks { display:flex; flex-wrap:wrap; gap:8px 26px; color:var(--muted); font-size:16px; padding:0; margin:0; list-style:none; }
+    .checks li::before { content:"✓ "; color:var(--ink); }
+    .phones { position:relative; height:620px; }
+    .phones img { position:absolute; width:58%; border-radius:28px; box-shadow:0 30px 60px rgba(16,32,27,.18); }
+    .phones img:first-child { left:0; top:40px; transform:rotate(-5deg); }
+    .phones img:last-child { right:0; top:0; transform:rotate(4deg); }
+    section.band { background:var(--wash); padding:72px 0; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+    .feature img { width:100%; border-radius:22px; display:block; box-shadow:0 14px 30px rgba(16,32,27,.10); }
+    .feature h2 { font-size:22px; margin:20px 0 6px; }
+    .feature p { color:var(--muted); margin:0; }
+    .faq { padding:72px 0; max-width:780px; }
+    .faq h2 { font-size:32px; letter-spacing:-0.02em; }
+    details { border-bottom:1px solid var(--line); padding:16px 0; }
+    summary { font-weight:700; font-size:18px; cursor:pointer; }
+    details p { color:var(--muted); margin:10px 0 0; }
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:15px; }
+    footer a { margin-right:20px; }
+    @media (max-width:860px) {
+      nav a:not(:last-child) { display:none; }
+      .hero { grid-template-columns:1fr; padding-top:20px; }
+      .phones { display:none; }
+      .btn { width:100%; justify-content:center; }
+      .features { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><img src="./assets/icon.png" alt="">Tenicue</a>
+      <nav aria-label="Site">
+        <a href="#coach">AI Coach</a>
+        <a href="#players">Find players</a>
+        <a href="./support/">Support</a>
+        <a href="./privacy/">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div>
+          <span class="pill">🎾 Now in beta on iPhone</span>
+          <h1>Your swing, coached.<br>Your next hit, <mark>nearby.</mark></h1>
+          <p class="lede">Upload a practice clip up to a minute long. Tenicue finds your swing, tells you the one thing to fix first, and shows tennis players who chose to go online near you.</p>
+          <div class="ctas">
+            <a class="btn dark" href="https://testflight.apple.com/join/wuQjJ7cm">Join the TestFlight beta →</a>
+            <span class="btn soon" aria-disabled="true">App Store · coming soon</span>
+          </div>
+          <ul class="checks">
+            <li>Free to start</li>
+            <li>Location stays approximate</li>
+            <li>English · 中文</li>
+          </ul>
+        </div>
+        <div class="phones" aria-hidden="true">
+          <img src="./assets/shots/5.jpg" alt="">
+          <img src="./assets/shots/1.jpg" alt="">
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <section class="band">
+    <div class="wrap features">
+      <div class="feature" id="coach">
+        <img src="./assets/shots/2.jpg" alt="Tenicue technique breakdown screen showing stance, swing path, weight transfer and contact point ratings">
+        <h2>One swing, picked for you</h2>
+        <p>Film a rally or a basket of balls. Tenicue looks for the hit, or you pause on the swing you want, and rates stance, swing path, weight transfer and contact point.</p>
+      </div>
+      <div class="feature">
+        <img src="./assets/shots/3.jpg" alt="Tenicue coach feedback and focus areas">
+        <h2>The fix that matters first</h2>
+        <p>Instead of a wall of text you get the single change to make next and a drill to practise it, with the rest of the notes underneath.</p>
+      </div>
+      <div class="feature" id="players">
+        <img src="./assets/shots/5.jpg" alt="Tenicue nearby map with players and a Find my match button">
+        <h2>Players nearby, on your terms</h2>
+        <p>Go online for 30 minutes, a few hours or until tonight. Others see an approximate area, never your exact spot, and you can go private at any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="faq" aria-labelledby="faq">
+      <h2 id="faq">Questions</h2>
+      <details>
+        <summary>Do I need an account to look around?</summary>
+        <p>No. You can browse the coach, the community feed and the nearby map as a guest. You only need an account to upload a clip, post, message or go online.</p>
+      </details>
+      <details>
+        <summary>How exact is my location?</summary>
+        <p>Nobody sees your exact location. When you go online, people browsing the map see an approximate area about 2 km across, and it turns off by itself at the time you choose (12 hours at most). It never renews on its own. If you would rather be findable for longer, a partner card shows only the area name you type, such as your city, to signed-in players for 30 days, and never on the map.</p>
+      </details>
+      <details>
+        <summary>What happens to my videos?</summary>
+        <p>Your clip is used to make your report. Before your first analysis the app asks your permission to send still frames from it to OpenAI for the analysis; you can withdraw that later in You &gt; Settings &gt; AI data sharing. Details are in the <a href="./privacy/">privacy policy</a>.</p>
+      </details>
+      <details>
+        <summary>Which sports?</summary>
+        <p>Tennis today: forehand, backhand, volley, slice, serve and overhead.</p>
+      </details>
+      <details>
+        <summary>How do I get help or delete my account?</summary>
+        <p>See <a href="./support/">Support</a>. You can delete your account in the app under You &gt; Settings.</p>
+      </details>
+    </section>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <a href="./support/">Support</a><a href="./privacy/">Privacy</a><a href="./terms/">Terms</a>
+      <span>© 2026 Tenicue</span>
+    </div>
+  </footer>
+</body>
+</html>
